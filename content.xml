@@ -1,0 +1,978 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>202604201700371UKU8I</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260420170037KYUHHG</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>3.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Probando para asegurar: calidad del software en aplicaciones de software</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>UT.5  Diseño y Realización de pruebas. Entornos de Desarrollo</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Nuria Fuentes Rodríguez</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Concreción curricular del RA 3 del módulo de Entornos de Desarrollo. </value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0-rc1</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1776688929225</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+  <odeProperty>
+    <key>footer</key>
+    <value>Entornos de Desarrollo
+IES Dr. Fleming. Oviedo</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mo76prjw-5trywcq9p</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Concreción curricular. Modelando soluciones seguras: Diagrama de clases en aplicaciones de redes sociales</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Concreción curricular. Modelando soluciones seguras: Diagrama de clases en aplicaciones de redes sociales</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Concreción curricular. Modelando soluciones seguras: Diagrama de clases en aplicaciones de redes sociales</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Concreción curricular. Modelando soluciones seguras: Diagrama de clases en aplicaciones de redes sociales</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mo76prjw-5trywcq9p</odePageId>
+      <odeBlockId>block-1776013449788-01nnelkh9</odeBlockId>
+      <blockName>Descripción de la SdA</blockName>
+      <iconName>file</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo76prjw-5trywcq9p</odePageId>
+          <odeBlockId>block-1776013449788-01nnelkh9</odeBlockId>
+          <odeIdeviceId>idevice-1776013449786-kcc439e5p</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Esta Situación de Aprendizaje se desarrolla en el tercer trimestre en el módulo de Entornos de Desarrollo (1º DAM) y se centra en el RA3: Verificación del funcionamiento de programas mediante pruebas.</p>
+<p>El alumnado trabajará en el diseño y ejecución de pruebas sobre una aplicación simulada (gestión de perfiles en red social), aplicando distintos tipos de testing (unitario, funcional, regresión, etc.), utilizando herramientas de automatización y documentando incidencias.</p>
+<p>Se integran aspectos de seguridad digital, uso responsable de tecnologías e identidad digital, alineando el aprendizaje técnico con los retos actuales.</p>
+<p><strong>Temporalización</strong>: se desarrolla durante el tercer trimestre durante 8 sesiones de 55 minutos.</p>
+<p><strong>Agrupamientos y organización espacial</strong>:</p>
+<ol>
+<li>Trabajo individual: Para ejercicios prácticos y refuerzo. Permite adaptar el ritmo de aprendizaje. </li>
+<li>Trabajo en pareja: Para actividades de revisión y detección de errores, esto favorece el aprendizaje entre iguales. </li>
+<li>Gran grupo: para explicaciones y puesta en común y debate. Por ejemplo reflexión sobre el uso responsable de tecnologías</li>
+</ol>
+<p>Estos agrupamientos permiten:</p>
+<ul>
+<li>Atender a la diversidad del alumnado</li>
+<li>Favorecer diferentes formas de participación</li>
+<li>Potenciar la motivación y el aprendizaje activo</li>
+<li>Facilitar la inclusión y el apoyo entre iguales.</li>
+</ul>
+<p>La <strong>organización espacial</strong>, cada aluno tiene un equipo individual para realizar el modelado de software, se agrupan de dos en dos las mesas para realizar la corrección del ejercicio del compañero. La entrega de tareas se realiza en Teams donde también tendrá acceso a los materiales.</p>
+<p>La combinación de distintos agrupamientos y una organización espacial flexible favorece la inclusión, la participación activa y la personalización del aprendizaje, en coherencia con los principios del DUA.</p>
+<p>Durante la realización de la SdA, el alumando debe desarrollar los siguientes <strong>productos finales</strong>:</p>
+<ol>
+<li>Plan de pruebas completo ,que incluya:</li>
+</ol>
+<ol style="list-style-type: upper-roman;">
+<li style="list-style-type: none;">
+<ul>
+<li>Funcionales</li>
+<li>Estructurales</li>
+<li>De regresión</li>
+</ul>
+</li>
+<li>Infografía interactiva sobre tipos de pruebas de software
+<ul>
+<li>Diseñado con Canva o Genially</li>
+<li>que incluyan las pruebas unitarias de clases y de funciones</li>
+</ul>
+</li>
+<li>Mini videojuego
+<ol style="list-style-type: lower-alpha;">
+<li>Juego sencillo con preguntas tipo test</li>
+<li>preguntas sobre: procedimientos y casos de pruebas, herramientas de depuración, pruebas automáticas, casos de prueba, tipos de pruebas</li>
+</ol>
+</li>
+</ol>
+<p>Los productos diseñados permiten evidenciar el logro del resultado de aprendizaje mediante la creación de soluciones prácticas, fomentando además la competencia digital, la creatividad y la responsabilidad en el uso de las tecnologías.</p>
+<p><strong>Herramientas tecnológicas y recursos:</strong></p>
+<ol>
+<li>Herramientas para el testeo del software
+<ol style="list-style-type: lower-alpha;">
+<li><a href="https://junit.org/" title="">JUnit</a></li>
+<li><a href="https://en.wikipedia.org/wiki/List_of_unit_testing_frameworks" title="">Frameworks de testing</a></li>
+</ol>
+</li>
+<li>Un entorno de desarrollo integrado: Eclipse que es el que están habituados para la programación en Java.</li>
+<li>Herramientas de diseño e interactividad, para la elaboración de la infografía interactiva:
+<ol style="list-style-type: lower-alpha;">
+<li><a href="https://www.canva.com/" title="">Canva</a></li>
+<li><a href="https://genially.com/es/" title="">Genially</a></li>
+</ol>
+</li>
+<li>Navegador para acceso al mini videojuego</li>
+<li>Plataformas de trabajo y entrega:
+<ol style="list-style-type: lower-alpha;">
+<li>Teams</li>
+</ol>
+</li>
+</ol>
+<p><em>La SdA permite reforzar contenidos clave mediante actividades guiadas, fomentando además el uso responsable de la tecnología y el desarrollo de competencias profesionales propias del sector.</em></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776013449786-kcc439e5p","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Esta Situación de Aprendizaje se desarrolla en el tercer trimestre en el módulo de Entornos de Desarrollo (1º DAM) y se centra en el RA3: Verificación del funcionamiento de programas mediante pruebas.</p>\n<p>El alumnado trabajará en el diseño y ejecución de pruebas sobre una aplicación simulada (gestión de perfiles en red social), aplicando distintos tipos de testing (unitario, funcional, regresión, etc.), utilizando herramientas de automatización y documentando incidencias.</p>\n<p>Se integran aspectos de seguridad digital, uso responsable de tecnologías e identidad digital, alineando el aprendizaje técnico con los retos actuales.</p>\n<p><strong>Temporalización</strong>: se desarrolla durante el tercer trimestre durante 8 sesiones de 55 minutos.</p>\n<p><strong>Agrupamientos y organización espacial</strong>:</p>\n<ol>\n<li>Trabajo individual: Para ejercicios prácticos y refuerzo. Permite adaptar el ritmo de aprendizaje. </li>\n<li>Trabajo en pareja: Para actividades de revisión y detección de errores, esto favorece el aprendizaje entre iguales. </li>\n<li>Gran grupo: para explicaciones y puesta en común y debate. Por ejemplo reflexión sobre el uso responsable de tecnologías</li>\n</ol>\n<p>Estos agrupamientos permiten:</p>\n<ul>\n<li>Atender a la diversidad del alumnado</li>\n<li>Favorecer diferentes formas de participación</li>\n<li>Potenciar la motivación y el aprendizaje activo</li>\n<li>Facilitar la inclusión y el apoyo entre iguales.</li>\n</ul>\n<p>La <strong>organización espacial</strong>, cada aluno tiene un equipo individual para realizar el modelado de software, se agrupan de dos en dos las mesas para realizar la corrección del ejercicio del compañero. La entrega de tareas se realiza en Teams donde también tendrá acceso a los materiales.</p>\n<p>La combinación de distintos agrupamientos y una organización espacial flexible favorece la inclusión, la participación activa y la personalización del aprendizaje, en coherencia con los principios del DUA.</p>\n<p>Durante la realización de la SdA, el alumando debe desarrollar los siguientes <strong>productos finales</strong>:</p>\n<ol>\n<li>Plan de pruebas completo ,que incluya:</li>\n</ol>\n<ol style=\"list-style-type: upper-roman;\">\n<li style=\"list-style-type: none;\">\n<ul>\n<li>Funcionales</li>\n<li>Estructurales</li>\n<li>De regresión</li>\n</ul>\n</li>\n<li>Infografía interactiva sobre tipos de pruebas de software\n<ul>\n<li>Diseñado con Canva o Genially</li>\n<li>que incluyan las pruebas unitarias de clases y de funciones</li>\n</ul>\n</li>\n<li>Mini videojuego\n<ol style=\"list-style-type: lower-alpha;\">\n<li>Juego sencillo con preguntas tipo test</li>\n<li>preguntas sobre: procedimientos y casos de pruebas, herramientas de depuración, pruebas automáticas, casos de prueba, tipos de pruebas</li>\n</ol>\n</li>\n</ol>\n<p>Los productos diseñados permiten evidenciar el logro del resultado de aprendizaje mediante la creación de soluciones prácticas, fomentando además la competencia digital, la creatividad y la responsabilidad en el uso de las tecnologías.</p>\n<p><strong>Herramientas tecnológicas y recursos:</strong></p>\n<ol>\n<li>Herramientas para el testeo del software\n<ol style=\"list-style-type: lower-alpha;\">\n<li><a href=\"https://junit.org/\" title=\"\">JUnit</a></li>\n<li><a href=\"https://en.wikipedia.org/wiki/List_of_unit_testing_frameworks\" title=\"\">Frameworks de testing</a></li>\n</ol>\n</li>\n<li>Un entorno de desarrollo integrado: Eclipse que es el que están habituados para la programación en Java.</li>\n<li>Herramientas de diseño e interactividad, para la elaboración de la infografía interactiva:\n<ol style=\"list-style-type: lower-alpha;\">\n<li><a href=\"https://www.canva.com/\" title=\"\">Canva</a></li>\n<li><a href=\"https://genially.com/es/\" title=\"\">Genially</a></li>\n</ol>\n</li>\n<li>Navegador para acceso al mini videojuego</li>\n<li>Plataformas de trabajo y entrega:\n<ol style=\"list-style-type: lower-alpha;\">\n<li>Teams</li>\n</ol>\n</li>\n</ol>\n<p><em>La SdA permite reforzar contenidos clave mediante actividades guiadas, fomentando además el uso responsable de la tecnología y el desarrollo de competencias profesionales propias del sector.</em></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mo76prjx-cmvjjlwbb</odePageId>
+  <odeParentPageId>page-mo76prjw-5trywcq9p</odeParentPageId>
+  <pageName>Intención Educativa de la SdA</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Intención Educativa de la SdA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Intención Educativa de la SdA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mo76prjx-cmvjjlwbb</odePageId>
+      <odeBlockId>block-1776014027997-e3plt1gnl</odeBlockId>
+      <blockName>Intención Educativa</blockName>
+      <iconName>diary</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo76prjx-cmvjjlwbb</odePageId>
+          <odeBlockId>block-1776014027997-e3plt1gnl</odeBlockId>
+          <odeIdeviceId>idevice-1776014027994-zc863mwbm</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Justificación</strong></p>
+<p>El aseguramiento de la calidad del software es clave en el desarrollo profesional. Esta SdA permite al alumnado adquirir competencias prácticas en testing, aspecto esencial en el entorno laboral.</p>
+<p>Además, se abordan riesgos asociados al software inseguro, conectando con el uso responsable de la tecnología.</p>
+<p>Los siguientes apartados muestran el impacto esperado de esta Situación de Aprendizaje:</p>
+<ul>
+<li>Desarrollo de habilidades en testing</li>
+<li>Mejora del pensamiento crítico</li>
+<li>Aplicación práctica de conocimientos</li>
+<li>Conciencia sobre seguridad digital</li>
+</ul>
+<p><strong>Relación con ODS :</strong></p>
+<ul style="list-style-type: circle;">
+<li>ODS 4: Educación de calidad</li>
+<li>ODS 9: Innovación tecnológica</li>
+<li>ODS 12: Uso responsable</li>
+</ul>
+<p><strong>Relación con  Retos del siglo XXI:</strong></p>
+<ul style="list-style-type: circle;">
+<li>Transformación digital</li>
+<li>Ciberseguridad</li>
+<li>Pensamiento crítico</li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776014027994-zc863mwbm","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Justificación</strong></p>\n<p>El aseguramiento de la calidad del software es clave en el desarrollo profesional. Esta SdA permite al alumnado adquirir competencias prácticas en testing, aspecto esencial en el entorno laboral.</p>\n<p>Además, se abordan riesgos asociados al software inseguro, conectando con el uso responsable de la tecnología.</p>\n<p>Los siguientes apartados muestran el impacto esperado de esta Situación de Aprendizaje:</p>\n<ul>\n<li>Desarrollo de habilidades en testing</li>\n<li>Mejora del pensamiento crítico</li>\n<li>Aplicación práctica de conocimientos</li>\n<li>Conciencia sobre seguridad digital</li>\n</ul>\n<p><strong>Relación con ODS :</strong></p>\n<ul style=\"list-style-type: circle;\">\n<li>ODS 4: Educación de calidad</li>\n<li>ODS 9: Innovación tecnológica</li>\n<li>ODS 12: Uso responsable</li>\n</ul>\n<p><strong>Relación con  Retos del siglo XXI:</strong></p>\n<ul style=\"list-style-type: circle;\">\n<li>Transformación digital</li>\n<li>Ciberseguridad</li>\n<li>Pensamiento crítico</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mo76prjy-1u1lieotp</odePageId>
+  <odeParentPageId>page-mo76prjw-5trywcq9p</odeParentPageId>
+  <pageName>Elementos curriculares</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Elementos curriculares</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Elementos curriculares</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mo76prjy-1u1lieotp</odePageId>
+      <odeBlockId>block-1776014317859-8mhhk7op2</odeBlockId>
+      <blockName>Elementos curriculares</blockName>
+      <iconName>present</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo76prjy-1u1lieotp</odePageId>
+          <odeBlockId>block-1776014317859-8mhhk7op2</odeBlockId>
+          <odeIdeviceId>idevice-1776014317857-8e70mglgx</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Módulo: </strong> Entornos de desarrollo</p>
+<p><strong>Ciclos: </strong></p>
+<ul>
+<li>Desarrollo de Aplicaciones Multimedia</li>
+<li>Desarrollo de Aplicaciones Web</li>
+</ul>
+<p><strong>Resultado de Aprendizaje: </strong></p>
+<p>RA3: Verifica el funcionamiento de programas diseñando y realizando pruebas.</p>
+<p><strong>Criterios de evaluación</strong></p>
+<ul>
+<li>Diseña correctamente casos de prueba</li>
+<li>Aplica tipos de testing</li>
+<li>Usa herramientas de automatización</li>
+<li>Documenta incidencias correctamente</li>
+</ul>
+<p><strong>Saberes básicos</strong></p>
+<ul>
+<li>Planificación de pruebas</li>
+<li>Tipos de pruebas</li>
+<li>Casos de prueba</li>
+<li>Pruebas unitarias</li>
+<li>Automatización</li>
+<li>Documentación de incidencias</li>
+<li>Dobles de prueba</li>
+</ul>
+<p><strong>Competencias clave:</strong></p>
+<ul>
+<li>Competencia digital (CD)</li>
+<li>Competencia STEM</li>
+<li>Aprender a aprender (CPSAA)</li>
+</ul>
+<p><strong>Competencias específicas:<br /></strong></p>
+<ol>
+<li>Diseñar pruebas software</li>
+<li>Verificar el funcionamiento de programas</li>
+<li>Documentar errores</li>
+<li>Aplicar herramientas de testing</li>
+</ol>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776014317857-8e70mglgx","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Módulo: </strong> Entornos de desarrollo</p>\n<p><strong>Ciclos: </strong></p>\n<ul>\n<li>Desarrollo de Aplicaciones Multimedia</li>\n<li>Desarrollo de Aplicaciones Web</li>\n</ul>\n<p><strong>Resultado de Aprendizaje: </strong></p>\n<p>RA3: Verifica el funcionamiento de programas diseñando y realizando pruebas.</p>\n<p><strong>Criterios de evaluación</strong></p>\n<ul>\n<li>Diseña correctamente casos de prueba</li>\n<li>Aplica tipos de testing</li>\n<li>Usa herramientas de automatización</li>\n<li>Documenta incidencias correctamente</li>\n</ul>\n<p><strong>Saberes básicos</strong></p>\n<ul>\n<li>Planificación de pruebas</li>\n<li>Tipos de pruebas</li>\n<li>Casos de prueba</li>\n<li>Pruebas unitarias</li>\n<li>Automatización</li>\n<li>Documentación de incidencias</li>\n<li>Dobles de prueba</li>\n</ul>\n<p><strong>Competencias clave:</strong></p>\n<ul>\n<li>Competencia digital (CD)</li>\n<li>Competencia STEM</li>\n<li>Aprender a aprender (CPSAA)</li>\n</ul>\n<p><strong>Competencias específicas:<br /></strong></p>\n<ol>\n<li>Diseñar pruebas software</li>\n<li>Verificar el funcionamiento de programas</li>\n<li>Documentar errores</li>\n<li>Aplicar herramientas de testing</li>\n</ol>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mo76prjy-0hg0d0tzo</odePageId>
+  <odeParentPageId>page-mo76prjw-5trywcq9p</odeParentPageId>
+  <pageName>Metodologías Activas</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Metodologías Activas</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Metodologías Activas</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mo76prjy-0hg0d0tzo</odePageId>
+      <odeBlockId>block-1776015489962-6veifocjq</odeBlockId>
+      <blockName>Metodologías Activas</blockName>
+      <iconName>think</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo76prjy-0hg0d0tzo</odePageId>
+          <odeBlockId>block-1776015489962-6veifocjq</odeBlockId>
+          <odeIdeviceId>idevice-1776015489960-h1lzjp7s3</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <ul></ul>
+<p>En esta SdA se utilizará el aprendizaje cooperativo:</p>
+<ul>
+<li>Trabajo en equipo que simula el entorno real de trabajo en el ámbito de desarrollo de software, revisando el código de otros y compartiendo errores y soluciones.</li>
+<li>Resolución conjunta de problemas, con lo que aumenta la motivación, hay mayor implicación y el trabajo es más dinámico.</li>
+<li>Evaluación entre iguales, la coevaluación o revisión entre iguales permite detectar errores en pruebas</li>
+</ul>
+<p>El aprendizaje cooperativo se justifica por su capacidad para reproducir dinámicas reales del desarrollo de software, mejorar la comprensión de contenidos complejos y favorecer un aprendizaje inclusivo, activo y orientado a la práctica profesional.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776015489960-h1lzjp7s3","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<ul></ul>\n<p>En esta SdA se utilizará el aprendizaje cooperativo:</p>\n<ul>\n<li>Trabajo en equipo que simula el entorno real de trabajo en el ámbito de desarrollo de software, revisando el código de otros y compartiendo errores y soluciones.</li>\n<li>Resolución conjunta de problemas, con lo que aumenta la motivación, hay mayor implicación y el trabajo es más dinámico.</li>\n<li>Evaluación entre iguales, la coevaluación o revisión entre iguales permite detectar errores en pruebas</li>\n</ul>\n<p>El aprendizaje cooperativo se justifica por su capacidad para reproducir dinámicas reales del desarrollo de software, mejorar la comprensión de contenidos complejos y favorecer un aprendizaje inclusivo, activo y orientado a la práctica profesional.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mo76prjy-cn6wom3e4</odePageId>
+  <odeParentPageId>page-mo76prjw-5trywcq9p</odeParentPageId>
+  <pageName>Vinculación con proyectos y programas del centro</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Vinculación con proyectos y programas del centro</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Vinculación con proyectos y programas del centro</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mo76prjy-cn6wom3e4</odePageId>
+      <odeBlockId>block-1776015895451-yk7s91fep</odeBlockId>
+      <blockName>Vinculación con Proyectos y Programas del Centro</blockName>
+      <iconName>pieces</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo76prjy-cn6wom3e4</odePageId>
+          <odeBlockId>block-1776015895451-yk7s91fep</odeBlockId>
+          <odeIdeviceId>idevice-1776015895449-bowswmq5d</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Esta SdA se relaciona con:</p>
+<ul>
+<li>Plan de Digitalización del Centro</li>
+<li>Plan de Competencia Digital</li>
+<li>Plan de Lectura, Escritura e Investigación</li>
+<li>Fomento de la empleabilidad y perfil profesional</li>
+</ul>
+<p>Además, contribuye a la creación de un portfolio digital del alumnado, útil para su futuro profesional.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776015895449-bowswmq5d","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Esta SdA se relaciona con:</p>\n<ul>\n<li>Plan de Digitalización del Centro</li>\n<li>Plan de Competencia Digital</li>\n<li>Plan de Lectura, Escritura e Investigación</li>\n<li>Fomento de la empleabilidad y perfil profesional</li>\n</ul>\n<p>Además, contribuye a la creación de un portfolio digital del alumnado, útil para su futuro profesional.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mo76prjy-1y9dvcx3l</odePageId>
+  <odeParentPageId>page-mo76prjw-5trywcq9p</odeParentPageId>
+  <pageName>Actividades complementarias y extraescolares</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividades complementarias y extraescolares</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividades complementarias y extraescolares</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mo76prjy-1y9dvcx3l</odePageId>
+      <odeBlockId>block-1776016044610-4nr9j5kjd</odeBlockId>
+      <blockName>Actividades complementarias y extraescolares</blockName>
+      <iconName>geography</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo76prjy-1y9dvcx3l</odePageId>
+          <odeBlockId>block-1776016044610-4nr9j5kjd</odeBlockId>
+          <odeIdeviceId>idevice-1776016044608-mr6vui8f6</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <ol>
+<li>Visualización de vídeos sobre casos reales de errores en apps</li>
+<li>Investigación de fallos de seguridad debido a errores de software</li>
+<li>Charla o recurso online sobre testing</li>
+<li>Investigación sobre buenas prácticas en desarrollo software</li>
+</ol>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776016044608-mr6vui8f6","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<ol>\n<li>Visualización de vídeos sobre casos reales de errores en apps</li>\n<li>Investigación de fallos de seguridad debido a errores de software</li>\n<li>Charla o recurso online sobre testing</li>\n<li>Investigación sobre buenas prácticas en desarrollo software</li>\n</ol>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mo76prjy-9ap3yk45y</odePageId>
+  <odeParentPageId>page-mo76prjw-5trywcq9p</odeParentPageId>
+  <pageName>Atribución y Descarga</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Atribución y Descarga</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Atribución y Descarga</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mo76prjy-9ap3yk45y</odePageId>
+      <odeBlockId>block-1776016165274-44aoj8blc</odeBlockId>
+      <blockName>Atribución y Descarga</blockName>
+      <iconName>download</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo76prjy-9ap3yk45y</odePageId>
+          <odeBlockId>block-1776016165274-44aoj8blc</odeBlockId>
+          <odeIdeviceId>idevice-1776016165273-dlleljye9</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <ul>
+<li>Recursos propios elaborados por el docente</li>
+<li>Herramientas utilizadas: IDE Eclipse, JUnit</li>
+<li>Recursos abiertos (OER) sobre seguridad digital</li>
+</ul>
+<p><br />👉 La SdA se distribuye bajo licencia educativa para uso en el aula y adaptación por otros docentes.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776016165273-dlleljye9","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<ul>\n<li>Recursos propios elaborados por el docente</li>\n<li>Herramientas utilizadas: IDE Eclipse, JUnit</li>\n<li>Recursos abiertos (OER) sobre seguridad digital</li>\n</ul>\n<p><br />👉 La SdA se distribuye bajo licencia educativa para uso en el aula y adaptación por otros docentes.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mo76prjy-9ap3yk45y</odePageId>
+      <odeBlockId>block-1776689040983-1pbgfywaw</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo76prjy-9ap3yk45y</odePageId>
+          <odeBlockId>block-1776689040983-1pbgfywaw</odeBlockId>
+          <odeIdeviceId>idevice-1776689040980-hw4gcvaum</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">Probando para asegurar: calidad del software en aplicaciones de software</span></td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-description">Concreción curricular del RA 3 del módulo de Entornos de Desarrollo. </span></td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">Nuria Fuentes Rodríguez</span></td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">creative commons: attribution - share alike 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="https://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#237376;color:#ffffff;">Descargar este eXe</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
